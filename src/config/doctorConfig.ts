@@ -2,7 +2,7 @@
  * ─────────────────────────────────────────────────────────────────────────────
  *  DOCTOR CONFIG: the only file you need to edit to re-brand this site.
  *
- *  1. Duplicate the `sarvar` preset below, change the values, and add it to
+ *  1. Duplicate the `jamshid` preset below, change the values, and add it to
  *     `doctorPresets`.
  *  2. Point `activePresetId` at your new preset.
  *  3. Drop the doctor's photos into /public/images and update the `src` paths.
@@ -330,13 +330,13 @@ const sharedCases: ClinicalCase[] = [
 
 /* ─────────────────────────────── Presets ─────────────────────────────── */
 
-const sarvar: DoctorProfile = {
-  id: "sarvar",
+const jamshid: DoctorProfile = {
+  id: "jamshid",
   presetLabel: { uz: "Jarroh-implantolog va ortoped", ru: "Хирург-имплантолог и ортопед" },
-  name: { uz: "Dr. Sarvar Akbarov", ru: "Д-р Сарвар Акбаров" },
-  signature: "Sarvar Akbarov",
-  firstName: { uz: "Sarvar", ru: "Сарвар" },
-  monogram: "SA",
+  name: { uz: "Dr. Jamshid Olimov", ru: "Д-р Джамшид Олимов" },
+  signature: "Jamshid Olimov",
+  firstName: { uz: "Jamshid", ru: "Джамшид" },
+  monogram: "JO",
   title: {
     uz: "Xalqaro toifadagi jarroh-implantolog va stomatolog-ortoped",
     ru: "Хирург-имплантолог и стоматолог-ортопед международной категории",
@@ -347,8 +347,8 @@ const sarvar: DoctorProfile = {
   },
   heroLead: { uz: "Bu yerda konveyer yo‘q.", ru: "Здесь нет конвейера." },
   heroSub: {
-    uz: "3D tashxisdan yakuniy tojgacha davolashning har bir bosqichini Dr. Sarvar Akbarov o‘zi bajaradi. Sizni assistentlarga topshirmaydi.",
-    ru: "От 3D-диагностики до финальной коронки каждый этап лечения проводит лично Д-р Сарвар Акбаров. Без передачи ассистентам.",
+    uz: "3D tashxisdan yakuniy tojgacha davolashning har bir bosqichini Dr. Jamshid Olimov o‘zi bajaradi. Sizni assistentlarga topshirmaydi.",
+    ru: "От 3D-диагностики до финальной коронки каждый этап лечения проводит лично Д-р Джамшид Олимов. Без передачи ассистентам.",
   },
   manifesto: {
     uz: [
@@ -364,8 +364,8 @@ const sarvar: DoctorProfile = {
     src: "/images/portrait-jamshid.jpg",
     cutout: "/images/cutout-jamshid.webp",
     alt: {
-      uz: "Dr. Sarvar Akbarov oq xalatda, qo‘llarini qovushtirgan holda",
-      ru: "Д-р Сарвар Акбаров в белом халате, руки скрещены",
+      uz: "Dr. Jamshid Olimov oq xalatda, qo‘llarini qovushtirgan holda",
+      ru: "Д-р Джамшид Олимов в белом халате, руки скрещены",
     },
     position: "50% 20%",
   },
@@ -513,7 +513,7 @@ const sarvar: DoctorProfile = {
 };
 
 const sardor: DoctorProfile = {
-  ...sarvar,
+  ...jamshid,
   id: "sardor",
   presetLabel: { uz: "Estetik stomatolog · mikro-vinirlar", ru: "Эстетический стоматолог · Микро-виниры" },
   name: { uz: "Dr. Sardor Rahimov", ru: "Д-р Сардор Рахимов" },
@@ -676,17 +676,17 @@ const sardor: DoctorProfile = {
   cases: [sharedCases[1], sharedCases[0], sharedCases[2]],
 };
 
-export const doctorPresets = { sarvar, sardor } satisfies Record<string, DoctorProfile>;
+export const doctorPresets = { jamshid, sardor } satisfies Record<string, DoctorProfile>;
 export type PresetId = keyof typeof doctorPresets;
 
 /* ───────────────────────────── Site settings ───────────────────────────── */
 
 export const site = {
-  activePresetId: "sarvar" as PresetId,
+  activePresetId: "jamshid" as PresetId,
   defaultLang: "uz" as Lang,
   /** Floating "Demo Rejimi" pill. Turn off for a real client launch. */
   showDemoSwitcher: false,
-  /** Adds a one-line note in the footer that names and cases are illustrative. */
+  /** Says at the top and in the footer that the doctor is made up, and keeps the site out of search. Turn off for a real client. */
   isDemo: true,
   /** UZS per 1 USD, used for the "≈ $" hint in the calculator. */
   usdRate: 12_650,

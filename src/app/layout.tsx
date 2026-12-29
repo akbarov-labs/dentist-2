@@ -44,6 +44,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   alternates: { canonical: "/" },
+  robots: site.isDemo ? { index: false } : undefined,
 };
 
 export const viewport: Viewport = {

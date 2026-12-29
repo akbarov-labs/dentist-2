@@ -54,7 +54,8 @@ function StructuredData() {
 export default function Home() {
   return (
     <SiteProvider>
-      <StructuredData />
+      {/* A made-up doctor must not reach search engines as a real one. */}
+      {site.isDemo ? null : <StructuredData />}
       <Header />
       <main id="main" className="relative z-[2]">
         <Hero />

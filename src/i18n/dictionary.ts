@@ -313,6 +313,8 @@ const uz = {
   footer: {
     rights: "Barcha huquqlar himoyalangan.",
     demo: "Namoyish sayti: shifokor ismi, holatlar va sharhlar misol sifatida berilgan.",
+    demoBar: "Namuna sayt: shifokor, raqamlar va sharhlar xayoliy.",
+    demoCta: "Menga ham shunday sayt kerak",
     license: "Tibbiy litsenziya",
   },
   demo: {
@@ -636,6 +638,8 @@ const ru: Dict = {
   footer: {
     rights: "Все права защищены.",
     demo: "Демо-сайт: имя врача, случаи и отзывы приведены для примера.",
+    demoBar: "Образец сайта: врач, цифры и отзывы вымышлены.",
+    demoCta: "Хочу такой же сайт",
     license: "Медицинская лицензия",
   },
   demo: {

@@ -2,6 +2,7 @@
 
 import { Menu, Phone, Send, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
+import { site } from "@/config/doctorConfig";
 import { useSite } from "@/context/SiteContext";
 import { phoneHref, telegramLink } from "@/lib/format";
 import { useOpenNow } from "@/lib/useOpenNow";
@@ -13,6 +14,11 @@ import { btnPrimary, btnSmall } from "@/components/ui/styles";
 export const NAV_IDS = ["services", "calculator", "cases", "faq"] as const;
 // Sections without a nav link are observed too, so the highlight clears instead of sticking to the last link passed.
 const OBSERVED_IDS = ["top", "approach", "protocol", "cases", "services", "calculator", "credentials", "reviews", "faq", "booking"];
+// Akbarov Labs' Telegram. The dashboard recognises website visitors by this first line, so keep it as on akbarovlabs.uz.
+const DEMO_CONTACT = {
+  uz: `https://t.me/its_akbarov?text=${encodeURIComponent("Salom! Saytdan yozyapman (stomatolog namunasi)")}`,
+  ru: `https://t.me/its_akbarov?text=${encodeURIComponent("Здравствуйте! Пишу с сайта (образец для стоматолога)")}`,
+};
 const FOCUSABLE = 'a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])';
 
 export function Header() {
@@ -118,6 +124,14 @@ export function Header() {
       >
         {t.nav.skip}
       </a>
+      {site.isDemo ? (
+        <p className="bg-ink px-4 py-2 text-center text-[13px] text-paper">
+          {t.footer.demoBar}{" "}
+          <a href={DEMO_CONTACT[lang]} target="_blank" rel="noopener noreferrer" className="inline-block py-1 font-medium underline underline-offset-4">
+            {t.footer.demoCta}
+          </a>
+        </p>
+      ) : null}
       <header
         className={`sticky top-0 z-50 transition-[background-color,box-shadow,border-color] duration-500 ${
           scrolled ? "border-b border-line/80 bg-paper/85 backdrop-blur-xl" : "border-b border-transparent bg-paper"
