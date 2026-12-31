@@ -279,8 +279,8 @@ const sharedCases: ClinicalCase[] = [
     id: "case-implant",
     category: "implant",
     title: { uz: "Old tish o‘rnida bitta implant", ru: "Один имплант во фронтальной зоне" },
-    image: "/images/case-implant.jpg",
-    focus: "50% 45%",
+    image: "/images/case-implant-crown.jpg",
+    focus: "50% 50%",
     problem: {
       uz: "Yuqori kesuvchi tish sinishi, 6 oy davomida olinadigan protez bilan yurgan.",
       ru: "Перелом верхнего резца, полгода носил съёмный протез.",
@@ -296,8 +296,8 @@ const sharedCases: ClinicalCase[] = [
     id: "case-veneers",
     category: "veneers",
     title: { uz: "8 ta E-max mikro-vinir", ru: "8 микро-виниров E-max" },
-    image: "/images/case-veneers.jpg",
-    focus: "48% 62%",
+    image: "/images/case-veneer-set.jpg",
+    focus: "50% 50%",
     problem: {
       uz: "Tishlar rangi notekis, eski plomba chegaralari ko‘rinib turardi.",
       ru: "Неравномерный цвет зубов, видны границы старых пломб.",
@@ -313,7 +313,7 @@ const sharedCases: ClinicalCase[] = [
     id: "case-allon6",
     category: "allOn6",
     title: { uz: "Pastki jag‘ to‘liq tiklash", ru: "Полное восстановление нижней челюсти" },
-    image: "/images/case-allon6.jpg",
+    image: "/images/case-full-arch.jpg",
     focus: "50% 50%",
     problem: {
       uz: "Pastki jag‘da 9 ta tish yo‘q edi, olinadigan protez ovqatlanishga xalaqit berardi.",
